@@ -12,13 +12,13 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
   # Upstream has not released the changes we need yet, so this tracks
   # upstream main at a fixed source revision.
-  version = "0.3.0-unstable-2026-12-06";
+  version = "0.3.0-unstable-2026-12-08";
 
   src = fetchFromGitHub {
     owner = "milieuim";
     repo = "vaultix";
-    rev = "20ce4fc864fa01f519741ff9c13baf17a76013ba";
-    hash = "sha256-iVj968Hn/1rdQtPQjTFHwo98644CDibLfSSlV3j0Z1U=";
+    rev = "ab8336ed7d43e44bd334ef6e0b3dc0fc00928d58";
+    hash = "sha256-XyG1/SwV8nXCvmrbwBefJgGU8LsVP6dvTh+g8ZuK2cQ=";
   };
 
   cargoHash = "sha256-8quSIQ80PBS210Xm13pcIEhUM2kN+d6wtRd5DDRjrK0=";
