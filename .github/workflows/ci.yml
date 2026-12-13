@@ -279,7 +279,7 @@ jobs:
             connect-timeout = 3
 
       - name: Configure Cachix
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: curious
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
