@@ -236,7 +236,7 @@ jobs:
               --json \
               --strict \
               --expr \
-              "import ./ci/jobs.nix { packageNames = ${PACKAGES}; }"
+              "import ./ci/jobs.nix { packageNames = builtins.fromJSON ''${PACKAGES}''; }"
             )"
           fi
 
