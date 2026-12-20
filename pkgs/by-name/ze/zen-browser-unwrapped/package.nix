@@ -16,7 +16,7 @@
 }:
 
 let
-  version = "1.27b";
+  version = "1.27.1b";
   binaryName = "zen";
   applicationName = "Zen Browser";
   libName = "zen-${version}";
@@ -24,12 +24,12 @@ let
   sources = {
     x86_64-linux = {
       url = "https://github.com/zen-browser/desktop/releases/download/${version}/zen.linux-x86_64.tar.xz";
-      hash = "sha256-xxLc6thC+nJzvh1Nez4DkZ2fsoI1td2pvg3+eVVzcTM=";
+      hash = "sha256-UZHmEHuL1Hat3MHgmXo19OuQkqEGdhV4wy91ufWKJak=";
     };
 
     aarch64-linux = {
       url = "https://github.com/zen-browser/desktop/releases/download/${version}/zen.linux-aarch64.tar.xz";
-      hash = "sha256-Nf3PLITPYcb5JLQou4Envw9kK1o2eOA7NrBzoOUIbpE=";
+      hash = "sha256-Wd/yfJOGYoi+ztmm6qjVSsxux3KdsT9N+90Xd/mGhrc=";
     };
   };
 
