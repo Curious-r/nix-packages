@@ -12,16 +12,16 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
   # Upstream has not released the changes we need yet, so this tracks
   # upstream main at a fixed source revision.
-  version = "0.3.0-unstable-2026-12-18";
+  version = "0.3.0-unstable-2026-12-27";
 
   src = fetchFromGitHub {
     owner = "milieuim";
     repo = "vaultix";
-    rev = "d502151ecd94370efe70190d888b8c593a3c833b";
-    hash = "sha256-4k7iLW6U8MqARDHB1jB3sTL++7+ECdwLxxr7ccDhcJI=";
+    rev = "b84ea2cc3d3b79202f74f438c9965a73a997feb0";
+    hash = "sha256-V9bCVhFB4OBs7DmSUSl0iVBIS8upR/0BI+XRsGPSIBg=";
   };
 
-  cargoHash = "sha256-92pjygKi9U/7NaXJPthvjBZfWHesdbzZ0ao+H8Z33vU=";
+  cargoHash = "sha256-xbxAg9B6YiljG1vkOYw7WlYi7moXE0iDydg60jZrTMY=";
 
   nativeBuildInputs = [
     rustPlatform.bindgenHook
